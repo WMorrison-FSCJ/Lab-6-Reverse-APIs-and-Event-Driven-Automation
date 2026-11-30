@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "deck_id": "2by333vjcchi",
+  "cards": [
+    {
+      "code": "8H",
+      "image": "https://deckofcardsapi.com/static/img/8H.png",
+      "images": {
+        "svg": "https://deckofcardsapi.com/static/img/8H.svg",
+        "png": "https://deckofcardsapi.com/static/img/8H.png"
+      },
+      "value": "8",
+      "suit": "HEARTS"
+    }
+  ],
+  "remaining": 51
+}
